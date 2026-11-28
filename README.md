@@ -2,6 +2,10 @@
 
 > Parte dos meus estudos em plataformas, confiabilidade e IA. Veja o [índice completo](https://github.com/antdelojpe).
 
+## Posição na trilha
+
+**Trilha 6 de 6.** Pré-requisito: [Software Engineering](https://github.com/antdelojpe/software-engineering). Recomendado antes: [AIOps](https://github.com/antdelojpe/aiops).
+
 ## Objetivo
 
 Construir aplicações de IA confiáveis, avaliáveis e seguras.
